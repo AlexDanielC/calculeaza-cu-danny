@@ -41,6 +41,7 @@ Alte lucruri utile:
 |---|---|
 | `index.html` | Structura paginii, tastele și desenul SVG cu Danny |
 | `style.css` | Designul: foaia de caiet, calculatorul, istoricul, animațiile lui Danny, tema de zi și de noapte |
+| `favicon.svg` | Iconița din tab: capul lui Danny, din același desen ca în pagină |
 | `script.js` | Logica: introducerea expresiei, parserul, funcțiile matematice, istoricul, comutatorul zi / noapte |
 | `tests/calculator.test.js` | Testele automate (`node --test`) |
 
@@ -65,6 +66,9 @@ bula lui Danny de pe telefon (apare la apăsare lungă, dispare la 2,5 secunde, 
 și tema de zi / noapte (urmează sistemul la prima vizită, apoi ține minte alegerea).
 
 ## Jurnal de modificări
+
+### 30 noiembrie 2026
+- **Favicon nou** cu Danny: capul cu țepi și fața din desenul din pagină, fără păpădie și umbră, ca să se vadă clar și la 16px.
 
 ### 21 noiembrie 2026
 - **Temă de noapte**, cu panoul solar al calculatorului drept comutator:
